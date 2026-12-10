@@ -1,0 +1,12 @@
+<h1>{{title}}</h1>
+<ul>
+    {{#each Users}}
+    <li>
+        {{this.name}}
+        <h2>{{this.riddle}}</h2>
+        <h3 style="display: none;">{{this.answer}}</h3>
+        <button onclick="toggleAnswer(this)">Show/Hide Answer</button>
+    </li>
+
+    {{/each}}
+</ul>
