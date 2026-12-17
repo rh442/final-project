@@ -58,6 +58,7 @@ function updateList() {
         const jokeElement = document.createElement('h2');
         const ansElement = document.createElement('h3');
         const authElement = document.createElement('p');
+        const timeElement = document.createElement('p');
         const liElement = document.createElement('li');
         const buttonElement = document.createElement('button');
 
@@ -67,6 +68,7 @@ function updateList() {
         ansElement.innerText = filteredList[i].answer;
         ansElement.style.display = 'none';
         authElement.innerText = "- " + filteredList[i].name;
+        timeElement.innerText = "( " + new Date(filteredList[i].createdAt).toLocaleDateString() + " )";
 
         buttonElement.innerText = "Show Answer";
         buttonElement.addEventListener('click', function () {
@@ -75,6 +77,7 @@ function updateList() {
 
         liElement.appendChild(jokeElement);
         liElement.appendChild(authElement);
+        liElement.appendChild(timeElement);
         liElement.appendChild(ansElement);
         liElement.appendChild(buttonElement);
 
