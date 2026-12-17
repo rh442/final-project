@@ -31,7 +31,7 @@ router.post('/', async function (req, res, next) {
   console.log(req.body)
   try {
     await Jokes.create({
-      name: "Anonymous",
+      name: req.body.name,
       riddle: req.body.riddle,
       answer: req.body.answer,
       jokeType: req.body.jokeType,

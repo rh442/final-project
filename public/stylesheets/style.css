@@ -156,3 +156,64 @@ label {
   background-color: rgba(205, 133, 63, .5);
   border-radius: 50px;
 }
+
+/* Small laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+  #list {
+
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+
+  }
+
+  #list li {
+    min-height: 400px;
+
+  }
+
+  #list li h2 {
+    padding-top: 50px;
+  }
+
+  #list li h3 {
+    padding-bottom: 50px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  #list {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+    padding: 0;
+  }
+
+  #list li h2 {
+    padding-top: 70px;
+  }
+
+  #list li h3 {
+    padding-bottom: 70px;
+  }
+
+  #form input,
+  label {
+    margin-top: 10px;
+    font-size: 10px;
+  }
+
+  #form select {
+    margin-top: 10px;
+  }
+
+  #submit {
+    margin-top: 10px;
+  }
+}
+
+/* Phones */
+@media (max-width: 480px) {}

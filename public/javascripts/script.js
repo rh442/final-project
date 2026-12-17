@@ -66,7 +66,7 @@ function updateList() {
         jokeElement.innerText = filteredList[i].riddle;
         ansElement.innerText = filteredList[i].answer;
         ansElement.style.display = 'none';
-        authElement.innerText = "- Anonymous";
+        authElement.innerText = "- " + filteredList[i].name;
 
         buttonElement.innerText = "Show Answer";
         buttonElement.addEventListener('click', function () {
