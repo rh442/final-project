@@ -216,4 +216,24 @@ label {
 }
 
 /* Phones */
-@media (max-width: 480px) {}
+@media (max-width: 480px) {
+  #list li h2 {
+    padding-top: 70px;
+  }
+
+  #list li {
+    min-height: 300px;
+
+  }
+
+  #list li p,
+  h2,
+  h3 {
+    padding: 0px 20px;
+
+  }
+
+  #buttons_container {
+    padding-top: 10px;
+  }
+}
