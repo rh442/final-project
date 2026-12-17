@@ -9,6 +9,7 @@ function toggleAnswer(button) {
         button.innerHTML = "Show Answer";
     }
 }
+let category = document.getElementById('category')
 let main_button = document.getElementById('Main')
 
 
@@ -113,6 +114,7 @@ sortDateBtn.addEventListener("click", () => {
 });
 punBtn.addEventListener("click", () => {
     filteredList = jokesList.filter(function (joke) {
+        category.innerText = "Puns";
         return joke.jokeType === "Pun";
     });
 
@@ -120,12 +122,14 @@ punBtn.addEventListener("click", () => {
 })
 riddleBtn.addEventListener("click", () => {
     filteredList = jokesList.filter(function (joke) {
+        category.innerText = "Riddles";
         return joke.jokeType === "Riddle";
     });
 
     updateList();
 })
 clrBtn.addEventListener('click', () => {
+    category.innerText = "ALL";
     filteredList = jokesList;
     updateList()
 })

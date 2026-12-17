@@ -9,6 +9,10 @@ a {
   color: #00B7FF;
 }
 
+#category {
+  text-align: center;
+}
+
 #banner {
   text-align: center;
   background-color: yellow;
