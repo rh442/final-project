@@ -5,6 +5,8 @@ const schema = new mongoose.Schema({
     name: String,
     riddle: String,
     answer: String,
+    jokeType: String,
+    createdAt: Date,
 });
 
-module.exports = mongoose.model('users', schema, 'Users');
+module.exports = mongoose.model('Jokes', schema);

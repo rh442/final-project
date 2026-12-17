@@ -1,14 +1,26 @@
-<h1>{{title}}</h1>
-<ul>
-    {{#each Users}}
-    <li>
-        {{this.name}}
-        <h2>{{this.riddle}}</h2>
-        <h3 style="display: none;">{{this.answer}}</h3>
-        <button onclick="toggleAnswer(this)">Show/Hide Answer</button>
-        <br>
-        <br>
-    </li>
+<h1 id="banner">SPHINX</h1>
+<button id="Main" class="nav">Home</button>
+<button id="Home" class="nav">Jokes Gallery</button>
+<button id="form_button" class="nav">Contribute a Joke</button>
+<div id="main_container">
 
-    {{/each}}
-</ul>
+
+
+    <div id="buttons_container">
+        <button id="sort_date">Sort by Dates ↓</button>
+        <br>
+        <br>
+        <button id="pun_filter">Filter by Puns</button>
+        <button id="riddle_filter">Filter by Riddles</button>
+        <button id="clear_filter">Clear Filter</button>
+    </div>
+
+
+    <ul id="list">
+    </ul>
+</div>
+
+
+
+<script src="/javascripts/script.js"></script>
+<link rel="stylesheet" href="/stylesheets/style.css">

@@ -1,14 +1,17 @@
 var express = require('express');
 var router = express.Router();
 // ...
-const Users = require('../models/users');
+const Jokes = require('../models/jokes');
 
 router.get('/', async function (req, res, next) {
   // Your code goes here
   try {
-    const data = await Users.find()
+    const data = await Jokes.find()
     console.log(data)
-    res.render('index', { title: 'Users', Users: data })
+    res.render('index', {
+      title: "Sphinx",
+      //Jokes: data 
+    })
   }
   catch (error) {
     console.log(error)

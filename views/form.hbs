@@ -1,0 +1,28 @@
+<h1 id="banner">SPHINX</h1>
+<button id="Main" class="nav">Home</button>
+<button id="Home" class="nav">Jokes Gallery</button>
+<button id="form_button" class="nav">Contribute a Joke</button>
+<div id="formContainer">
+
+    <form id="jokeForm">
+        <div id="form">
+            <h1>Form</h1>
+            <label for="Joke">Joke:</label>
+            <input type="text" id="riddle" name="riddle" placeholder="Enter Your Joke" required>
+            <br>
+            <label for="answer">Answer:</label>
+            <input type="text" id="answer" name="answer" placeholder="Enter the Answer" required>
+            <br>
+            <label for="cars">Choose a category:</label>
+            <select name="jokeType" id="jokeType">
+                <option value="Riddle">Riddle</option>
+                <option value="Pun">Pun</option>
+            </select>
+            <br>
+            <button id='submit' type="submit">Submit</button>
+        </div>
+
+    </form>
+</div>
+<script src="/javascripts/form.js"></script>
+<link rel="stylesheet" href="/stylesheets/style.css">

@@ -1,8 +1,158 @@
 body {
   padding: 50px;
+  padding-top: 0px;
   font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  background-color: burlywood;
 }
 
 a {
   color: #00B7FF;
+}
+
+#banner {
+  text-align: center;
+  background-color: yellow;
+  width: 100%;
+  padding: 0px;
+  margin: 0px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  border-radius: 10px;
+  background-image: url('../images/sphinx.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 14%;
+}
+
+#list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 0;
+}
+
+#list li {
+  list-style: none;
+  text-align: center;
+  padding: 15px;
+  background-image: url('../images/papyrus.png');
+  background-size: 140%;
+  background-position: center;
+  min-height: 300px;
+}
+
+#list li p,
+h2,
+h3 {
+  padding: 0px 50px;
+
+}
+
+#list li h2 {
+  padding-top: 30px;
+}
+
+#list li h3 {
+  padding-bottom: 30px;
+}
+
+#formContainer {
+  text-align: center;
+  margin: 0 auto;
+  width: 100%;
+  background-color: #f2d468;
+  border-radius: 10px;
+
+
+}
+
+#jokeForm {
+  background-image: url(../images/papyrus.png);
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+
+}
+
+#form h1 {
+  margin-top: -100px;
+}
+
+#form {
+  padding-top: 200px;
+}
+
+#form input,
+label {
+  margin-top: 50px;
+  font-size: 20px;
+}
+
+#form select {
+  margin-top: 50px;
+}
+
+#submit {
+  margin-top: 50px;
+}
+
+#buttons_container {
+  padding-top: 50px;
+}
+
+.nav {
+  min-width: 100px;
+  height: 30px;
+  background-color: bisque;
+  border: solid brown;
+}
+
+button {
+  background-color: bisque;
+  border: solid brown;
+  cursor: pointer;
+}
+
+#submit {
+  width: 100px;
+  height: 30px;
+}
+
+#main_container {
+  background-color: #f2d468;
+  border-radius: 10px;
+  padding-bottom: 30px;
+}
+
+.break {
+  color: black;
+  background-color: black;
+}
+
+h2,
+h3,
+p,
+input {
+  font-family: "Indie Flower", cursive;
+
+}
+
+h1,
+button,
+label {
+  font-family: "Unlock", serif;
+}
+
+#homeContainer {
+  background-color: #f2d468;
+  min-height: 50vw;
+  align-content: center;
+  background-image: url('../images/Raccoon.png');
+  background-size: 53%;
+}
+
+#homeContainer h2 {
+  background-color: rgba(205, 133, 63, .5);
+  border-radius: 50px;
 }
